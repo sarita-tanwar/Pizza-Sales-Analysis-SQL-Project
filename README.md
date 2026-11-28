@@ -129,3 +129,7 @@ The project strengthened my SQL querying and analytical skills and
 provided practical experience in solving real-world business problems
 using data.
 
+## Author
+**Sarita Tanwar**
+
+[LinkedIn](https://www.linkedin.com/in/saritatanwar/) | [GitHub](https://github.com/sarita-tanwar) | [Portfolio](https://lovable.dev/projects/ece6d134-74ae-4140-a175-b375e020923b?preview-path=%2F%23projects)
